@@ -13,11 +13,11 @@ logger = logging.getLogger(__name__)
 #   CLASS_NAMES = ["Normal", "Pneumonia", "TB"]
 #   CLASS_NAMES = ["Pneumonia", "TB", "Normal"]
 # ─────────────────────────────────────────────────────────────────────────────
-CLASS_NAMES = ["Class_0", "Class_1", "Class_2"]
+CLASS_NAMES = ["Normal", "Pneumonia", "TB"]
 
 
 def load_detector(weights_path: str):
-    """Load Keras model from .h5 or .keras file. Returns None on failure."""
+    """Load Keras model from .h5 / .keras file. Returns None on failure."""
     try:
         import tensorflow as tf
         model = tf.keras.models.load_model(weights_path)

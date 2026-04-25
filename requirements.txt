@@ -2,7 +2,7 @@ fastapi
 uvicorn[standard]
 torch
 torchvision
-tensorflow
+tensorflow-cpu
 pillow
 python-multipart
 numpy
