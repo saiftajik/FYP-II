@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+torch
+torchvision
+tensorflow
+pillow
+python-multipart
+numpy
